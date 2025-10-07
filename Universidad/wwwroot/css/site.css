@@ -1,0 +1,108 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+  background-color: #212529 !important;
+  color: #fff !important;
+}
+
+/* Estilos para modo oscuro */
+.table {
+  --bs-table-bg: #212529;
+  --bs-table-color: #fff;
+  background-color: #212529 !important;
+  color: #fff !important;
+}
+
+.table th,
+.table td {
+  background-color: #212529 !important;
+  color: #fff !important;
+  border-color: #495057 !important;
+}
+
+.table-hover tbody tr:hover {
+  background-color: #495057 !important;
+  color: #fff !important;
+}
+
+.table-hover tbody tr:hover td {
+  background-color: #495057 !important;
+  color: #fff !important;
+}
+
+.table-light {
+  background-color: #343a40 !important;
+  color: #fff !important;
+}
+
+.table-light th,
+.table-light td {
+  background-color: #343a40 !important;
+  color: #fff !important;
+  border-color: #495057 !important;
+}
+
+.alert-info {
+  background-color: #0f5132 !important;
+  border-color: #0a3622 !important;
+  color: #b6ffda !important;
+}
+
+.card {
+  background-color: #343a40 !important;
+  border-color: #495057 !important;
+}
+
+.form-control {
+  background-color: #495057 !important;
+  border-color: #6c757d !important;
+  color: #fff !important;
+}
+
+.form-control:focus {
+  background-color: #495057 !important;
+  border-color: #80bdff !important;
+  color: #fff !important;
+}
+
+/* Asegurar que el texto sea visible en todas las tablas */
+table, th, td {
+  color: #fff !important;
+}
+
+/* Estilos para botones en tablas */
+.btn-warning {
+  background-color: #ffc107 !important;
+  border-color: #ffc107 !important;
+  color: #000 !important;
+}
+
+.btn-info {
+  background-color: #0dcaf0 !important;
+  border-color: #0dcaf0 !important;
+  color: #000 !important;
+}
+
+.btn-danger {
+  background-color: #dc3545 !important;
+  border-color: #dc3545 !important;
+  color: #fff !important;
+}

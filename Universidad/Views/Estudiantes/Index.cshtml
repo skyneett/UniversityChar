@@ -1,0 +1,39 @@
+﻿@model IEnumerable<Universidad.Models.Estudiante>
+
+@{
+    ViewData["Title"] = "Estudiantes";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="d-flex align-items-center mb-4">
+    <img src="https://images.unsplash.com/photo-1503676382389-4809596d5290?auto=format&fit=crop&w=400&q=80" class="rounded me-3" style="width:80px; height:80px; object-fit:cover;" alt="Estudiantes" />
+    <h1 class="display-6 text-white">Listado de Estudiantes</h1>
+</div>
+<p class="text-light">Consulta y administra la información de los estudiantes inscritos.</p>
+<p>
+    <a asp-action="Create" class="btn btn-success">Agregar Estudiante</a>
+</p>
+<table class="table table-dark table-hover">
+    <thead>
+        <tr>
+            <th class="text-white">@Html.DisplayNameFor(model => model.Nombre)</th>
+            <th class="text-white">@Html.DisplayNameFor(model => model.Correo)</th>
+            <th class="text-white">@Html.DisplayNameFor(model => model.FechaNacimiento)</th>
+            <th class="text-white">Acciones</th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td class="text-white">@Html.DisplayFor(modelItem => item.Nombre)</td>
+            <td class="text-white">@Html.DisplayFor(modelItem => item.Correo)</td>
+            <td class="text-white">@Html.DisplayFor(modelItem => item.FechaNacimiento)</td>
+            <td>
+                <a asp-action="Edit" asp-route-id="@item.EstudianteId" class="btn btn-sm btn-warning">Editar</a>
+                <a asp-action="Details" asp-route-id="@item.EstudianteId" class="btn btn-sm btn-info">Detalles</a>
+                <a asp-action="Delete" asp-route-id="@item.EstudianteId" class="btn btn-sm btn-danger">Eliminar</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>
